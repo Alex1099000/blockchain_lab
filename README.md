@@ -55,9 +55,9 @@
 
 ### График
 
-Путь к графику:
+График для task3-four-org-backwards
 
-- prog-autom-consensus-analyzer/results/task3-four-org-backwards/graph.png
+![graph](graph.png)
 
 Комментарий:
 
